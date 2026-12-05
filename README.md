@@ -1,3 +1,5 @@
+Mlcs açılımı MAO license control system
+Mao lisans kontrol sistemi
 Bir oyunda kullanın
 
 import maokit
